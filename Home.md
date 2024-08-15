@@ -2,6 +2,8 @@
 
 Welcome to the **openPyVisionBook** repository! This project is an in-depth exploration of video processing techniques, mixing, and effects using Python, PyQt, and OpenCV. It is designed for both beginners and advanced users who are interested in the intricacies of video manipulation, and it is structured as a comprehensive book with accompanying code examples.
 
+![the final project](https://github.com/AlessioMichelassi/openPyVisionBook/blob/master/data/imgs/image32.png)
+
 ## Project Overview
 
 This repository contains the complete source code and documentation for the *openPyVisionBook*. The book is divided into chapters, each focusing on different aspects of video processing, from basic image manipulation to advanced mixing techniques.
@@ -24,6 +26,8 @@ The project is organized into the following main components:
 - `source_code/`: Includes all Python scripts and modules used in the book.
 - `data/`: Holds image and video assets used in the examples.
 - `images/`: Contains images referenced in the book.
+
+![what you will learn](https://github.com/AlessioMichelassi/openPyVisionBook/blob/master/data/imgs/image22.png)
 
 ## Getting Started
 
