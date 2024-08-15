@@ -48,7 +48,7 @@ Each chapter's code can be run independently. Navigate to the source_code/ direc
 Example:
     
 ```bash
-python ...youtPathC:\openPyVisionBook\openPyVisionBook\cap2\cap2_5\cap2_5_1\cap2_5_1_01.py
+python ...yourPathC:\openPyVisionBook\openPyVisionBook\cap2\cap2_5\cap2_5_1\cap2_5_1_01.py
 ```
 
 Contributions
